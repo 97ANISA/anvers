@@ -219,10 +219,60 @@ export const worlds = [
   }
 ];
 
+const scenes: Record<string, [string,string,string]> = {
+  "mercury": [
+    "The first orbit",
+    "Before you arrived, I had already crossed the same darkness countless times. There is something strange about beginnings: from inside them, they rarely look like beginnings at all. Sometimes they look like another ordinary morning.",
+    "Sebelum kamu datang, aku telah melintasi kegelapan yang sama berkali-kali. Ada yang aneh tentang permulaan: dari dalamnya, kita jarang mengenalinya sebagai permulaan. Kadang ia hanya terlihat seperti pagi biasa."
+  ],
+  "venus": [
+    "Behind the clouds",
+    "Somewhere beneath the light you see, the ground is quiet. I cannot step out of my atmosphere to show you who I am. I can only wonder whether being understood requires being seen in a different kind of light.",
+    "Di suatu tempat di balik cahaya yang kamu lihat, permukaanku sunyi. Aku tidak bisa keluar dari atmosferku untuk menunjukkan siapa diriku. Aku hanya bisa bertanya apakah untuk dipahami, aku perlu dilihat dalam cahaya yang berbeda."
+  ],
+  "earth": [
+    "An ordinary morning",
+    "I remember no particular morning more than another. Yet someone somewhere opens a window, someone comes home, someone leaves a light on. What you call an ordinary day is made of countless small arrivals.",
+    "Aku tidak mengingat satu pagi lebih istimewa dari pagi lain. Namun di suatu tempat seseorang membuka jendela, seseorang pulang, seseorang membiarkan lampu menyala. Hari yang kamu sebut biasa tersusun dari begitu banyak kepulangan kecil."
+  ],
+  "mars": [
+    "A river without water",
+    "Imagine following a dry valley until the horizon disappears. Nothing is flowing now, but the shape of the ground tells you that something once did. You do not have to invent the river to know it mattered.",
+    "Bayangkan menyusuri lembah kering sampai cakrawala menghilang. Kini tidak ada yang mengalir, tetapi bentuk tanah menunjukkan bahwa dahulu pernah ada sesuatu. Kamu tidak perlu menciptakan kembali sungai itu untuk mengetahui bahwa keberadaannya berarti."
+  ],
+  "jupiter": [
+    "Inside the storm",
+    "You may wish to find a quiet center inside me, a place where everything finally settles. But I cannot offer you such a simple picture. My storm moves within a world that is larger than the storm itself.",
+    "Mungkin kamu berharap menemukan pusat yang tenang di dalam diriku, tempat segalanya akhirnya reda. Namun aku tidak bisa memberimu gambaran sesederhana itu. Badaiku bergerak di dalam dunia yang lebih besar daripada badai itu sendiri."
+  ],
+  "saturn": [
+    "The space between",
+    "From where you stand, the gaps in my rings look like fine dark lines. I wonder how many things you call whole are actually held together by space, movement, and the freedom of their pieces to remain separate.",
+    "Dari tempatmu berdiri, celah di cincinku terlihat seperti garis gelap yang halus. Aku bertanya-tanya berapa banyak hal yang kamu sebut utuh sebenarnya terbentuk dari ruang, gerak, dan kebebasan bagian-bagiannya untuk tetap terpisah."
+  ],
+  "uranus": [
+    "A different horizon",
+    "The Sun returns to me in a rhythm unlike the one you know. If you came here carrying a clock from Earth, it would still tick, but it could not teach you how to live through my seasons.",
+    "Matahari kembali kepadaku dalam irama yang berbeda dari yang kamu kenal. Jika kamu datang membawa jam dari Bumi, ia masih akan berdetak, tetapi tidak dapat mengajarimu bagaimana menjalani musim-musimku."
+  ],
+  "neptune": [
+    "A quiet disturbance",
+    "Before you knew my name, something in the sky did not quite follow your calculations. I like that thought: an absence that was not empty, a question that existed before its answer.",
+    "Sebelum kamu mengenal namaku, ada sesuatu di langit yang tidak sepenuhnya mengikuti perhitunganmu. Aku menyukai gagasan itu: ketidakhadiran yang tidak kosong, sebuah pertanyaan yang ada sebelum jawabannya."
+  ],
+  "pluto": [
+    "After the name",
+    "When you finally sent a spacecraft to see me, my surface did not look like the argument you had been having about me. There were mountains and a pale plain. A place can be more complicated than the word that introduces it.",
+    "Ketika akhirnya kamu mengirim wahana untuk melihatku, permukaanku tidak terlihat seperti perdebatanmu tentang diriku. Ada pegunungan dan dataran pucat. Sebuah tempat bisa jauh lebih rumit daripada kata yang memperkenalkannya."
+  ]
+};
+
 export const journeys: Record<string, JourneyData> = Object.fromEntries(worlds.map(w => [w.id, {
   id:w.id, chapter:"Chapter "+w.number, title:w.title, theme:w.theme,
   pages:[
     {id:"opening",type:"opening",eyebrow:"A voice from the dark",title:w.title,english:"I am "+w.id.charAt(0).toUpperCase()+w.id.slice(1)+".",indonesian:"Aku adalah "+w.id.charAt(0).toUpperCase()+w.id.slice(1)+".",button:"Listen"},
-    ...(["science","story","reflection","question"] as const).map((type,i)=>({id:type,type,eyebrow:["Astronomy","A story","Reflection","A question"][i],english:w[type][0],indonesian:w[type][1],button:type==="question"?"Return to the universe":"Continue"}))
+    ...(["science","story"] as const).map((type,i)=>({id:type,type,eyebrow:["Astronomy","A story"][i],english:w[type][0],indonesian:w[type][1],button:"Continue"})),
+    {id:"scene",type:"story",eyebrow:"A closer look",title:scenes[w.id][0],english:scenes[w.id][1],indonesian:scenes[w.id][2],button:"Continue"},
+    ...(["reflection","question"] as const).map((type,i)=>({id:type,type,eyebrow:["Reflection","A question"][i],english:w[type][0],indonesian:w[type][1],button:type==="question"?"Return to the universe":"Continue"}))
   ]
 } satisfies JourneyData]));

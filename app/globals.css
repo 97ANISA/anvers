@@ -53,3 +53,38 @@ button:disabled{cursor:default;opacity:.35}
 .av-progress span.active{background:var(--av-accent)}
 @media(max-width:700px){.av-explore{grid-template-columns:1fr;gap:16px}.av-map{max-width:min(100%,420px)}.av-top{display:block}.av-top>span{display:block;margin-top:12px}.av-panel{padding:20px}.av-panel .av-symbol{font-size:40px;margin:8px 0}.av-panel h2{font-size:32px}.av-galaxy{gap:18px}.av-reader-header{justify-content:space-between}.av-reading article{min-height:260px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* A continuous cinematic layer, with procedural planet illustrations. */
+.av-galaxy{background:radial-gradient(ellipse at 28% 48%,#27335150,transparent 48%),radial-gradient(ellipse at 78% 16%,#432e5238,transparent 44%),#050811}
+.av-stars{opacity:.7;mask-image:linear-gradient(#000,#0009);animation:av-breathe 12s ease-in-out infinite alternate}
+.av-explore{max-width:1340px}
+.av-map{max-width:min(680px,72vh);transition:transform .85s cubic-bezier(.2,.7,.2,1),opacity .8s;isolation:isolate}
+.av-map::before{content:"";position:absolute;inset:9%;z-index:-1;border-radius:50%;background:radial-gradient(ellipse,#dbb5750b,transparent 60%);box-shadow:inset 0 0 80px #737bba09}
+.av-sun{box-shadow:0 0 30px #ffc97db0,0 0 80px #f9c86c40,0 0 140px #e2a45422}
+.av-orb{z-index:1;translate:-50% -50%;transform:none}
+.av-orb[aria-pressed=true]{z-index:5}
+.av-orb[aria-pressed=true] .av-art{filter:drop-shadow(0 0 10px var(--art-color))}
+.av-orb-label{top:94%;padding:3px 6px;background:#090d18dd;border-radius:6px}
+.av-panel{background:linear-gradient(145deg,#151d2dbe,#0a0e19b0);border-color:color-mix(in srgb,var(--av-accent) 23%,transparent);transition:opacity .65s,transform .7s;position:relative}
+.av-hero-planet{display:flex;justify-content:center;padding:16px 0 24px}
+.av-art{position:relative;display:inline-grid;place-items:center;isolation:isolate;flex:none;width:var(--art-size);height:var(--art-size);border-radius:50%;filter:drop-shadow(0 0 calc(var(--art-size)*.13) color-mix(in srgb,var(--art-color) 30%,transparent))}
+.av-art-body{position:absolute;inset:0;overflow:hidden;border-radius:50%;background:var(--art-texture),var(--art-color);box-shadow:inset 0 0 3px #fff6}
+.av-art-body::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 24% 20%,#fff5 0%,transparent 35%),radial-gradient(circle at 34% 33%,transparent 24%,#0005 62%,#030711 100%);box-shadow:inset -2px -1px 6px #03060f55}
+.av-ring{position:absolute;width:170%;height:42%;border-radius:50%;transform:rotate(-23deg);border:calc(var(--art-size)*.065) double #e6cc94aa;box-shadow:0 0 0 calc(var(--art-size)*.018) #a68d6c66;clip-path:polygon(0 0,26% 0,26% 50%,74% 50%,74% 0,100% 0,100% 100%,0 100%);pointer-events:none}
+.av-expedition{display:grid;justify-items:end;gap:8px;color:#c0c8d8;font-size:12px}
+.av-entering .av-map{transform:scale(1.65);opacity:.1}
+.av-entering .av-panel{transform:scale(1.12);opacity:.05}
+.av-entering .av-worlds{opacity:0;transition:opacity .5s}
+.av-reading-planet{display:grid;place-items:center;margin:0 0 18px}
+.av-reading-opening{margin-bottom:36px}
+.av-reading article{min-height:350px}
+.av-reader{background:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--av-accent,#c3ad91) 18%,#0b1121),transparent 65%),#070a13}
+.av-reader-header{padding-right:clamp(16px,4vw,52px)}
+.av-reader-nav button{min-height:44px}
+.av-worlds button{min-height:44px}
+.av-audio{position:fixed;z-index:90;right:14px;bottom:max(12px,env(safe-area-inset-bottom));border:1px solid #aab6d044;background:#080d1be8;color:#dce1ed;font-size:11px;padding:9px 13px;border-radius:99px;box-shadow:0 4px 22px #0005}
+.av-audio span{margin-right:4px;color:#ead3a1}
+.av-galaxy,.av-reader{padding-bottom:76px}
+@keyframes av-breathe{from{opacity:.45}to{opacity:.85}}
+@media(max-width:700px){.av-map{max-width:min(100%,420px)}.av-orb .av-art{scale:.78}.av-expedition{justify-items:start;margin-top:12px}.av-hero-planet .av-art{scale:.85}.av-hero-planet{padding:0}.av-reading article{min-height:290px}.av-reader-header{gap:8px}.av-reading-opening .av-art{scale:.85}.av-panel{padding:22px}.av-galaxy{padding-bottom:75px}.av-reader{padding-bottom:70px}}
+@media(prefers-reduced-motion:reduce){.av-entering .av-map,.av-entering .av-panel{transform:none}.av-stars{animation:none}}
