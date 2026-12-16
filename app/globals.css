@@ -170,3 +170,31 @@ button:disabled{cursor:default;opacity:.35}
  .av-film-nav{grid-template-columns:1fr 1fr;gap:6px}.av-film-nav .av-film-next{font-size:12px;padding:10px 12px}.av-film-steps{grid-column:1/-1;grid-row:2;justify-content:center}.av-film-steps button{width:30px}.av-film-footer-note{margin-top:0}
 }
 @media(prefers-reduced-motion:reduce){.av-film-planet .av-art{animation:none}}
+
+/* Observable motion, not just a slow opacity effect. */
+.av-orbit-track{position:absolute;inset:0;pointer-events:none;animation:av-orbit-turn var(--orbit-period) linear infinite;transform-origin:50% 50%}
+.av-orbit-track .av-orb{pointer-events:auto}
+.av-orbit-upright{display:grid;place-items:center;position:relative;animation:av-orbit-counter var(--orbit-period) linear infinite}
+.av-orbit-upright .av-orb-label{top:calc(100% + 8px)}
+.av-motion-paused .av-orbit-track,.av-motion-paused .av-orbit-upright,.av-map:has(.av-orb:focus-visible) .av-orbit-track,.av-map:has(.av-orb:focus-visible) .av-orbit-upright{animation-play-state:paused}
+.av-orbit-toggle{position:absolute;right:0;bottom:18px;z-index:10;padding:7px 12px;background:#0b1122cc;border:1px solid #b6c3e844;border-radius:20px;font-size:11px;color:#e5e7ef;min-height:36px}
+.av-solar-flare{position:absolute;left:50%;top:50%;translate:-50% -50%;width:12%;aspect-ratio:1;border-radius:50%;background:#ffbd6d18;box-shadow:0 0 30px #ffb14c55;pointer-events:none;animation:av-solar-pulse 3.8s ease-in-out infinite}
+.av-film-nebula{animation:av-nebula-drift 12s ease-in-out infinite alternate;background-size:137px 151px,193px 187px,150% 150%}
+.av-distant-stars{position:absolute;inset:-20%;z-index:-1;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 22px 33px,#fff9 98%,transparent),radial-gradient(1px 1px at 118px 90px,#fff8 98%,transparent);background-size:177px 143px,233px 251px;animation:av-star-drift 24s linear infinite}
+.av-comet{position:absolute;z-index:2;left:72%;top:14%;width:105px;height:1px;background:linear-gradient(90deg,transparent,#d6e4ff);rotate:-32deg;opacity:0;pointer-events:none;animation:av-comet-pass 7s linear infinite}
+.av-comet-two{left:30%;top:44%;animation-delay:3.5s;width:65px}
+.av-film-planet .av-art{animation:av-planet-sway 6s ease-in-out infinite}
+.av-film-scene .av-film-planet .av-art,.av-film-quiet .av-film-planet .av-art{animation:av-planet-sway 8s ease-in-out infinite}
+.av-film-planet .av-art-body,.av-hero-planet .av-art-body{background-size:140% 115%;animation:av-surface 16s ease-in-out infinite alternate}
+.av-film-planet .av-art-body::after{background:radial-gradient(circle at 24% 20%,#fff5 0%,transparent 35%),radial-gradient(circle at 34% 33%,transparent 24%,#0005 62%,#030711 100%)}
+.av-film-quiet .av-film-visual{opacity:.58}
+.av-film-primary-id .av-film-prose{font-family:var(--font-heading),Georgia,serif;font-size:clamp(25px,2.65vw,39px);line-height:1.35}
+@keyframes av-orbit-turn{to{transform:rotate(360deg)}}
+@keyframes av-orbit-counter{to{transform:rotate(-360deg)}}
+@keyframes av-solar-pulse{0%,100%{scale:1;opacity:.4}50%{scale:1.55;opacity:.9}}
+@keyframes av-nebula-drift{0%{background-position:0 0,0 0,0 0;opacity:.45}100%{background-position:35px -20px,-25px 30px,100% 70%;opacity:.85}}
+@keyframes av-star-drift{to{transform:translate(8%,5%)}}
+@keyframes av-comet-pass{0%,55%{opacity:0;transform:translate(0,0)}57%{opacity:.9}66%{opacity:0;transform:translate(-230px,150px)}100%{opacity:0;transform:translate(-230px,150px)}}
+@keyframes av-planet-sway{0%,100%{transform:translateY(-9px) rotate(-3deg) scale(.98)}50%{transform:translateY(11px) rotate(3deg) scale(1.04)}}
+@keyframes av-surface{from{background-position:0% 35%}to{background-position:100% 55%}}
+@media(prefers-reduced-motion:reduce){.av-orbit-track,.av-orbit-upright,.av-solar-flare,.av-film-nebula,.av-distant-stars,.av-comet,.av-film-planet .av-art,.av-film-planet .av-art-body,.av-hero-planet .av-art-body{animation:none!important}}

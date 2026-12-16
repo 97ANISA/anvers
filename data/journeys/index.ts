@@ -9,20 +9,20 @@ export const worlds = [
     "symbol": "☿",
     "number": "01",
     "science": [
-      "I am the smallest of the eight planets. My year lasts only 88 Earth days.",
-      "Aku yang terkecil di antara delapan planet. Satu tahunku hanya berlangsung 88 hari Bumi."
+      "A year here lasts 88 Earth days. A solar day, from one sunrise to the next, lasts twice as long.",
+      "Setahun di sini hanya 88 hari Bumi. Tapi dari satu matahari terbit ke matahari terbit berikutnya, justru butuh dua kali lebih lama."
     ],
     "story": [
-      "I have never needed to be large to complete an orbit. Yet I circle so close to the Sun that the difference between day and night is immense.",
-      "Aku tidak pernah perlu menjadi besar untuk menyelesaikan satu orbit. Namun aku mengitari Matahari begitu dekat hingga perbedaan suhu siang dan malam sangat besar."
+      "There is no thick blanket of air to keep the heat after sunset. Some of my craters have never seen sunlight.",
+      "Aku tidak punya atmosfer tebal yang bisa menahan panas setelah Matahari terbenam. Bahkan ada kawahku yang tidak pernah kena sinar Matahari."
     ],
     "reflection": [
-      "There is no applause when I complete another revolution. I simply begin again.",
-      "Tidak ada tepuk tangan saat aku menyelesaikan satu putaran lagi. Aku hanya memulai kembali."
+      "I keep making my way around the Sun. I don't think much about whether the last trip was a success. There is always a bit more ground ahead of me.",
+      "Aku terus mengitari Matahari. Aku tidak terlalu memikirkan apakah putaran terakhirku berhasil atau tidak. Di depan masih ada jarak yang harus kutempuh."
     ],
     "question": [
-      "What would you begin if nobody were watching?",
-      "Apa yang akan kamu mulai jika tidak ada seorang pun yang melihat?"
+      "Is there something you've wanted to try for a while, but keep putting off? It can be something small.",
+      "Ada hal yang sudah lama ingin kamu coba, tapi terus kamu tunda? Tidak harus sesuatu yang besar."
     ]
   },
   {
@@ -33,20 +33,20 @@ export const worlds = [
     "symbol": "♀",
     "number": "02",
     "science": [
-      "From Earth, I shine brightly. Beneath my clouds, a dense atmosphere traps heat; my surface is hotter than Mercury's.",
-      "Dari Bumi, aku bersinar terang. Di bawah awanku, atmosfer yang tebal memerangkap panas; permukaanku lebih panas daripada Merkurius."
+      "My clouds reflect a great deal of sunlight. Beneath them, the surface is hotter than Mercury's because my atmosphere traps heat.",
+      "Awanku memantulkan banyak cahaya Matahari. Di bawahnya, permukaanku lebih panas daripada Merkurius karena atmosferku memerangkap panas."
     ],
     "story": [
-      "They named me after beauty. I wonder how much of beauty belongs to the one who looks, rather than the one being seen.",
-      "Mereka menamaiku dengan nama yang melambangkan keindahan. Aku bertanya-tanya, seberapa banyak keindahan berasal dari yang memandang, bukan dari yang dipandang."
+      "People on Earth can watch me at dawn or dusk. I imagine some of them stop for a moment on their way to work. From there, I look rather lovely.",
+      "Orang di Bumi bisa melihatku saat fajar atau senja. Mungkin ada yang berhenti sebentar dalam perjalanan ke tempat kerja. Dari sana aku memang kelihatan cantik."
     ],
     "reflection": [
-      "You can admire my light without knowing what it is like beneath my clouds.",
-      "Kamu dapat mengagumi cahayaku tanpa mengetahui seperti apa rasanya berada di balik awanku."
+      "I don't mind being admired. I'd just like someone to be curious about the parts they can't see, too.",
+      "Aku tidak keberatan dikagumi. Aku cuma ingin ada yang penasaran dengan bagian diriku yang tidak kelihatan."
     ],
     "question": [
-      "What remains of you when nobody is admiring you?",
-      "Apa yang tersisa dari dirimu ketika tidak ada yang mengagumimu?"
+      "When someone asks how you're doing, is there anything you wish you could tell them?",
+      "Kalau seseorang bertanya apa kabarmu, adakah sesuatu yang sebenarnya ingin kamu ceritakan?"
     ]
   },
   {
@@ -57,20 +57,20 @@ export const worlds = [
     "symbol": "⊕",
     "number": "03",
     "science": [
-      "Liquid water covers most of my surface. I am the only world where life is currently known to exist.",
-      "Air cair menutupi sebagian besar permukaanku. Aku satu-satunya dunia yang sejauh ini diketahui memiliki kehidupan."
+      "Most of my surface is covered by water. So far, I am the only world you know for certain has life.",
+      "Sebagian besar permukaanku tertutup air. Sejauh ini, hanya di sinilah kamu tahu dengan pasti bahwa kehidupan ada."
     ],
     "story": [
-      "You have spent every ordinary morning beneath my sky. Perhaps that is why it rarely seems extraordinary.",
-      "Kamu telah menghabiskan setiap pagi yang biasa di bawah langitku. Mungkin itulah sebabnya ia jarang terasa istimewa."
+      "It's raining somewhere right now. Someone is hanging laundry, someone is buying breakfast, and someone is late for the bus. None of that makes it into photographs taken from space.",
+      "Sekarang, di suatu tempat, sedang turun hujan. Ada yang menjemur pakaian, membeli sarapan, ada juga yang ketinggalan bus. Semua itu tidak kelihatan dalam foto-fotoku dari luar angkasa."
     ],
     "reflection": [
-      "Home is a strange thing. From the Moon, even the place you wanted to escape becomes a small blue light.",
-      "Rumah adalah hal yang aneh. Dari Bulan, bahkan tempat yang ingin kamu tinggalkan menjadi sebuah cahaya biru kecil."
+      "Perhaps you've been somewhere far away and missed the sound of a familiar door opening. I like that people can remember such ordinary things.",
+      "Mungkin kamu pernah pergi jauh dan tiba-tiba rindu suara pintu rumah dibuka. Aku suka bahwa manusia bisa mengingat hal-hal sesederhana itu."
     ],
     "question": [
-      "What would you miss about today if you could never return to it?",
-      "Apa yang akan kamu rindukan dari hari ini jika kamu tidak bisa kembali?"
+      "What is the first thing you usually do when you get home?",
+      "Apa hal pertama yang biasanya kamu lakukan begitu sampai rumah?"
     ]
   },
   {
@@ -81,20 +81,20 @@ export const worlds = [
     "symbol": "♂",
     "number": "04",
     "science": [
-      "Old valleys and minerals on my surface preserve evidence of a wetter past.",
-      "Lembah purba dan mineral di permukaanku menyimpan bukti masa lalu yang lebih basah."
+      "The valleys and minerals on my surface suggest that liquid water was once much more common here.",
+      "Lembah dan mineral di permukaanku menunjukkan bahwa dulu air cair jauh lebih banyak ditemukan di sini."
     ],
     "story": [
-      "Water once moved through places that are silent now. The channels remain, even though the rivers are gone.",
-      "Air pernah mengalir melalui tempat-tempat yang kini sunyi. Alurnya masih ada, meskipun sungainya telah hilang."
+      "Some of the channels are quite easy to see from above. If you follow them with your eyes, you can almost work out where the water went.",
+      "Beberapa alur itu cukup mudah terlihat dari atas. Kalau kamu mengikuti bentuknya dengan mata, kamu hampir bisa membayangkan ke mana airnya dulu mengalir."
     ],
     "reflection": [
-      "I cannot return to the world I was. But my history has not disappeared; it has become part of my landscape.",
-      "Aku tidak dapat kembali menjadi dunia yang dahulu. Namun sejarahku tidak lenyap; ia menjadi bagian dari bentang alamku."
+      "It has been a very long time since that lake dried up. The rocks are still worth looking at.",
+      "Sudah lama sekali danau itu mengering. Bebatuannya masih menarik untuk dilihat."
     ],
     "question": [
-      "Which traces of your past are still shaping the person you are?",
-      "Jejak masa lalu mana yang masih membentuk dirimu hari ini?"
+      "Is there a place you remember that looks different now?",
+      "Ada tempat yang kamu ingat, tapi sekarang sudah berubah?"
     ]
   },
   {
@@ -105,20 +105,20 @@ export const worlds = [
     "symbol": "♃",
     "number": "05",
     "science": [
-      "I am the largest planet. My Great Red Spot is an immense, long-lived storm.",
-      "Aku planet terbesar. Bintik Merah Besarku adalah badai raksasa yang telah bertahan lama."
+      "I'm the largest planet. The Great Red Spot is a long-lived storm, visible for generations through telescopes.",
+      "Aku planet terbesar. Bintik Merah Besar adalah badai yang sudah diamati selama beberapa generasi melalui teleskop."
     ],
     "story": [
-      "From far away, my bands look orderly. Inside them, winds rush in different directions.",
-      "Dari kejauhan, pita-pitaku tampak teratur. Di dalamnya, angin berembus ke berbagai arah."
+      "The clouds in the next band are moving in a different direction from these. Everything looks neatly arranged from Earth. I assure you it's rather windy down here.",
+      "Awan di pita sebelah bergerak ke arah yang berbeda dari awan ini. Dari Bumi semuanya tampak rapi. Percayalah, di sini anginnya kencang sekali."
     ],
     "reflection": [
-      "Size and stillness are different things. The storm belongs to me, but it is not the whole of me.",
-      "Besar dan tenang adalah dua hal berbeda. Badai itu bagian dariku, tetapi bukan seluruh diriku."
+      "Some days I imagine what it would be like to have a surface you could sit on. A chair would be nice. Nothing fancy.",
+      "Kadang aku membayangkan bagaimana rasanya punya permukaan yang bisa diduduki. Kursi saja sudah cukup. Tidak perlu yang mewah."
     ],
     "question": [
-      "What do people fail to notice when they call you strong?",
-      "Apa yang luput mereka lihat saat menyebutmu kuat?"
+      "When was the last time someone asked you whether you needed a hand?",
+      "Kapan terakhir kali seseorang bertanya apakah kamu butuh bantuan?"
     ]
   },
   {
@@ -129,20 +129,20 @@ export const worlds = [
     "symbol": "♄",
     "number": "06",
     "science": [
-      "My rings are countless pieces of ice and rock, not solid bands. They change over time.",
-      "Cincinku terdiri dari tak terhitung pecahan es dan batu, bukan pita padat. Cincin itu berubah seiring waktu."
+      "The rings are made mostly of pieces of ice. Some are tiny; others are much larger. They orbit me separately.",
+      "Cincinku sebagian besar tersusun dari pecahan es. Ada yang sangat kecil, ada yang jauh lebih besar. Masing-masing mengorbitku."
     ],
     "story": [
-      "From a distance they seem like one perfect thing. Come closer, and perfection breaks into fragments.",
-      "Dari kejauhan semuanya terlihat sempurna. Mendekatlah, dan kesempurnaan itu terurai menjadi pecahan."
+      "When the rings are seen edge-on from Earth, they almost disappear. The pieces are still here. You simply have a different view.",
+      "Ketika cincinku dilihat dari samping oleh orang di Bumi, cincin itu hampir menghilang. Pecahan esnya masih ada. Sudut pandangmu saja yang berbeda."
     ],
     "reflection": [
-      "Nothing in my rings is obliged to stay exactly where it is forever. Their movement is part of what you find beautiful.",
-      "Tidak ada yang wajib selamanya tinggal tepat di tempatnya dalam cincinku. Gerak mereka adalah bagian dari keindahan yang kamu lihat."
+      "I still have those rings. But now when I look out, there's no Cassini.",
+      "Aku masih punya cincin-cincin itu. Tapi sekarang, saat melihat ke sekeliling, Cassini sudah tidak ada."
     ],
     "question": [
-      "If you knew a moment could not last, would you experience it differently?",
-      "Jika kamu tahu suatu momen tidak akan bertahan, apakah kamu akan menjalaninya dengan cara berbeda?"
+      "Is there an ordinary moment you wish you had taken a photograph of?",
+      "Ada momen biasa yang sekarang kamu harap dulu sempat kamu foto?"
     ]
   },
   {
@@ -153,20 +153,20 @@ export const worlds = [
     "symbol": "⛢",
     "number": "07",
     "science": [
-      "My axis is tilted about 98 degrees. I rotate almost on my side.",
-      "Sumbu rotasiku miring sekitar 98 derajat. Aku berputar hampir menyamping."
+      "My axis is tilted about 98 degrees. For part of my orbit, one pole points almost directly toward the Sun.",
+      "Sumbu rotasiku miring sekitar 98 derajat. Selama sebagian orbitku, salah satu kutubku hampir langsung menghadap Matahari."
     ],
     "story": [
-      "The other planets did not give me a model to follow. My seasons unfold in a way that would seem unfamiliar to them.",
-      "Planet lain tidak memberiku pola untuk diikuti. Musim-musimku berlangsung dengan cara yang terasa asing bagi mereka."
+      "Your Earth has four familiar seasons. Mine take years and years. You'd have to bring a great many books if you came to spend a winter here.",
+      "Bumimu punya empat musim yang sudah kamu kenal. Musimku berlangsung bertahun-tahun. Kamu harus membawa banyak buku kalau mau menghabiskan satu musim dingin di sini."
     ],
     "reflection": [
-      "Still, I belong to the same Sun. Difference has never removed me from this family of worlds.",
-      "Meski begitu, aku tetap mengitari Matahari yang sama. Perbedaan tidak pernah mengeluarkanku dari keluarga dunia ini."
+      "I've been turning this way for a very long time. I can't really imagine doing it any other way.",
+      "Aku sudah berputar seperti ini sejak lama sekali. Aku sulit membayangkan harus berputar dengan cara lain."
     ],
     "question": [
-      "Which part of yourself have you been trying to straighten out for someone else?",
-      "Bagian mana dari dirimu yang selama ini berusaha kamu luruskan demi orang lain?"
+      "Is there a habit of yours that other people find a little strange, but you rather like?",
+      "Ada kebiasaanmu yang dianggap agak aneh oleh orang lain, tapi sebenarnya kamu sukai?"
     ]
   },
   {
@@ -177,20 +177,20 @@ export const worlds = [
     "symbol": "♆",
     "number": "08",
     "science": [
-      "I orbit far from the Sun, and my atmosphere contains some of the fastest winds in the solar system.",
-      "Aku mengitari Matahari dari kejauhan, dan atmosferku memiliki beberapa angin tercepat di tata surya."
+      "Sunlight takes about four hours to reach me. Despite the distance, my atmosphere has remarkably fast winds.",
+      "Cahaya Matahari butuh sekitar empat jam untuk sampai kepadaku. Meski sejauh ini, angin di atmosferku luar biasa kencang."
     ],
     "story": [
-      "For a long time, my existence was inferred from the movement of another world before I was observed through a telescope.",
-      "Untuk waktu yang lama, keberadaanku disimpulkan dari gerak dunia lain sebelum aku diamati melalui teleskop."
+      "Before I was discovered, people were trying to figure out why Uranus wasn't moving quite as they expected. They worked out where to look for another planet.",
+      "Sebelum aku ditemukan, orang-orang sedang mencari tahu kenapa gerak Uranus tidak persis seperti perkiraan mereka. Mereka pun menghitung di mana kira-kira planet lain berada."
     ],
     "reflection": [
-      "There are things that change the world around them without being immediately visible.",
-      "Ada hal-hal yang mengubah dunia di sekelilingnya tanpa segera terlihat."
+      "It must have been a good evening for the people in that observatory. I sometimes wonder whether they went home and told anyone.",
+      "Pasti menyenangkan sekali malam itu bagi orang-orang di observatorium. Kadang aku penasaran apakah setelah pulang mereka bercerita kepada seseorang."
     ],
     "question": [
-      "What is moving beneath the surface of your quietest days?",
-      "Apa yang bergerak di balik permukaan hari-harimu yang paling sunyi?"
+      "Have you ever been quietly happy about something you didn't tell anybody?",
+      "Pernah nggak kamu diam-diam senang tentang sesuatu, tapi tidak menceritakannya kepada siapa pun?"
     ]
   },
   {
@@ -201,78 +201,274 @@ export const worlds = [
     "symbol": "♇",
     "number": "09",
     "science": [
-      "In 2006, I was classified as a dwarf planet. I still orbit the Sun.",
-      "Pada 2006, aku diklasifikasikan sebagai planet katai. Aku masih mengitari Matahari."
+      "In 2006, astronomers classified me as a dwarf planet. My orbit around the Sun did not change.",
+      "Pada 2006, para astronom mengelompokkanku sebagai planet katai. Orbitku mengelilingi Matahari tidak berubah."
     ],
     "story": [
-      "They once called me a planet. Then the word changed. Out here, my ice and mountains remained.",
-      "Dahulu mereka memanggilku planet. Kemudian sebutan itu berubah. Di sini, es dan gunung-gunungku tetap ada."
+      "I hear some of you still call me the ninth planet. Others correct them. I am not particularly concerned; it takes me about 248 Earth years to finish a trip around the Sun.",
+      "Katanya sebagian dari kalian masih menyebutku planet kesembilan. Yang lain mengoreksi. Aku sendiri tidak terlalu memikirkannya; satu putaranku mengelilingi Matahari saja butuh sekitar 248 tahun Bumi."
     ],
     "reflection": [
-      "The conversation was far away from me. I kept moving through the dark.",
-      "Percakapan itu berlangsung jauh dariku. Aku terus bergerak menembus gelap."
+      "I'm glad you came to see for yourself. The view from here is quite different.",
+      "Aku senang kamu datang untuk melihat sendiri. Pemandangan dari sini memang berbeda."
     ],
     "question": [
-      "If the name others give you changed tomorrow, what would still be yours?",
-      "Jika sebutan yang diberikan orang lain kepadamu berubah esok hari, apa yang tetap menjadi milikmu?"
+      "Is there something about you that a person would only learn by spending time with you?",
+      "Ada sesuatu tentang dirimu yang baru bisa diketahui orang kalau mereka menghabiskan waktu bersamamu?"
     ]
   }
 ];
 
-const scenes: Record<string, [string,string,string]> = {
+const voices:Record<string,string[][]> = {
   "mercury": [
-    "The first orbit",
-    "Before you arrived, I had already crossed the same darkness countless times. There is something strange about beginnings: from inside them, they rarely look like beginnings at all. Sometimes they look like another ordinary morning.",
-    "Sebelum kamu datang, aku telah melintasi kegelapan yang sama berkali-kali. Ada yang aneh tentang permulaan: dari dalamnya, kita jarang mengenalinya sebagai permulaan. Kadang ia hanya terlihat seperti pagi biasa."
+    [
+      "You found me. Come a little closer.",
+      "Kamu menemukanku. Sini, mendekat sedikit."
+    ],
+    [
+      "A year here lasts 88 Earth days. A solar day, from one sunrise to the next, lasts twice as long.",
+      "Setahun di sini hanya 88 hari Bumi. Tapi dari satu matahari terbit ke matahari terbit berikutnya, justru butuh dua kali lebih lama."
+    ],
+    [
+      "There is no thick blanket of air to keep the heat after sunset. Some of my craters have never seen sunlight.",
+      "Aku tidak punya atmosfer tebal yang bisa menahan panas setelah Matahari terbenam. Bahkan ada kawahku yang tidak pernah kena sinar Matahari."
+    ],
+    [
+      "There is ice in some of those dark craters. Yes, ice. On the planet nearest the Sun. I find it rather funny when people think they know me just because they know where I live.",
+      "Di beberapa kawah gelap itu ada es. Iya, es. Di planet yang paling dekat dengan Matahari. Lucu juga kalau orang merasa sudah mengenalku hanya karena tahu di mana aku tinggal."
+    ],
+    [
+      "I keep making my way around the Sun. I don't think much about whether the last trip was a success. There is always a bit more ground ahead of me.",
+      "Aku terus mengitari Matahari. Aku tidak terlalu memikirkan apakah putaran terakhirku berhasil atau tidak. Di depan masih ada jarak yang harus kutempuh."
+    ],
+    [
+      "Is there something you've wanted to try for a while, but keep putting off? It can be something small.",
+      "Ada hal yang sudah lama ingin kamu coba, tapi terus kamu tunda? Tidak harus sesuatu yang besar."
+    ]
   ],
   "venus": [
-    "Behind the clouds",
-    "Somewhere beneath the light you see, the ground is quiet. I cannot step out of my atmosphere to show you who I am. I can only wonder whether being understood requires being seen in a different kind of light.",
-    "Di suatu tempat di balik cahaya yang kamu lihat, permukaanku sunyi. Aku tidak bisa keluar dari atmosferku untuk menunjukkan siapa diriku. Aku hanya bisa bertanya apakah untuk dipahami, aku perlu dilihat dalam cahaya yang berbeda."
+    [
+      "Oh, you're here. Were you looking for the brightest thing in the sky?",
+      "Oh, kamu datang. Tadi kamu mencari benda yang paling terang di langit, ya?"
+    ],
+    [
+      "My clouds reflect a great deal of sunlight. Beneath them, the surface is hotter than Mercury's because my atmosphere traps heat.",
+      "Awanku memantulkan banyak cahaya Matahari. Di bawahnya, permukaanku lebih panas daripada Merkurius karena atmosferku memerangkap panas."
+    ],
+    [
+      "People on Earth can watch me at dawn or dusk. I imagine some of them stop for a moment on their way to work. From there, I look rather lovely.",
+      "Orang di Bumi bisa melihatku saat fajar atau senja. Mungkin ada yang berhenti sebentar dalam perjalanan ke tempat kerja. Dari sana aku memang kelihatan cantik."
+    ],
+    [
+      "A spacecraft once landed here and sent back pictures of the rocks. It didn't last long. The heat and pressure are difficult to survive. Those pictures look nothing like the little white light you see from Earth.",
+      "Pernah ada wahana yang mendarat dan mengirim foto bebatuanku. Tidak bertahan lama. Panas dan tekanannya sulit ditahan. Foto-foto itu sama sekali tidak mirip titik putih kecil yang kamu lihat dari Bumi."
+    ],
+    [
+      "I don't mind being admired. I'd just like someone to be curious about the parts they can't see, too.",
+      "Aku tidak keberatan dikagumi. Aku cuma ingin ada yang penasaran dengan bagian diriku yang tidak kelihatan."
+    ],
+    [
+      "When someone asks how you're doing, is there anything you wish you could tell them?",
+      "Kalau seseorang bertanya apa kabarmu, adakah sesuatu yang sebenarnya ingin kamu ceritakan?"
+    ]
   ],
   "earth": [
-    "An ordinary morning",
-    "I remember no particular morning more than another. Yet someone somewhere opens a window, someone comes home, someone leaves a light on. What you call an ordinary day is made of countless small arrivals.",
-    "Aku tidak mengingat satu pagi lebih istimewa dari pagi lain. Namun di suatu tempat seseorang membuka jendela, seseorang pulang, seseorang membiarkan lampu menyala. Hari yang kamu sebut biasa tersusun dari begitu banyak kepulangan kecil."
+    [
+      "Hello again. You know this place better than any other.",
+      "Halo lagi. Kamu sudah mengenal tempat ini lebih baik daripada planet mana pun."
+    ],
+    [
+      "Most of my surface is covered by water. So far, I am the only world you know for certain has life.",
+      "Sebagian besar permukaanku tertutup air. Sejauh ini, hanya di sinilah kamu tahu dengan pasti bahwa kehidupan ada."
+    ],
+    [
+      "It's raining somewhere right now. Someone is hanging laundry, someone is buying breakfast, and someone is late for the bus. None of that makes it into photographs taken from space.",
+      "Sekarang, di suatu tempat, sedang turun hujan. Ada yang menjemur pakaian, membeli sarapan, ada juga yang ketinggalan bus. Semua itu tidak kelihatan dalam foto-fotoku dari luar angkasa."
+    ],
+    [
+      "In 1990, Voyager 1 turned its camera back toward me. I was barely a point of light in the photograph. All the places you could ever call home were somewhere inside that little point.",
+      "Pada 1990, Voyager 1 mengarahkan kameranya kembali kepadaku. Dalam foto itu aku nyaris hanya sebuah titik cahaya. Semua tempat yang mungkin kamu sebut rumah ada di dalam titik kecil itu."
+    ],
+    [
+      "Perhaps you've been somewhere far away and missed the sound of a familiar door opening. I like that people can remember such ordinary things.",
+      "Mungkin kamu pernah pergi jauh dan tiba-tiba rindu suara pintu rumah dibuka. Aku suka bahwa manusia bisa mengingat hal-hal sesederhana itu."
+    ],
+    [
+      "What is the first thing you usually do when you get home?",
+      "Apa hal pertama yang biasanya kamu lakukan begitu sampai rumah?"
+    ]
   ],
   "mars": [
-    "A river without water",
-    "Imagine following a dry valley until the horizon disappears. Nothing is flowing now, but the shape of the ground tells you that something once did. You do not have to invent the river to know it mattered.",
-    "Bayangkan menyusuri lembah kering sampai cakrawala menghilang. Kini tidak ada yang mengalir, tetapi bentuk tanah menunjukkan bahwa dahulu pernah ada sesuatu. Kamu tidak perlu menciptakan kembali sungai itu untuk mengetahui bahwa keberadaannya berarti."
+    [
+      "Careful where you step. The dust gets everywhere.",
+      "Hati-hati melangkah. Debu di sini gampang sekali bertebaran."
+    ],
+    [
+      "The valleys and minerals on my surface suggest that liquid water was once much more common here.",
+      "Lembah dan mineral di permukaanku menunjukkan bahwa dulu air cair jauh lebih banyak ditemukan di sini."
+    ],
+    [
+      "Some of the channels are quite easy to see from above. If you follow them with your eyes, you can almost work out where the water went.",
+      "Beberapa alur itu cukup mudah terlihat dari atas. Kalau kamu mengikuti bentuknya dengan mata, kamu hampir bisa membayangkan ke mana airnya dulu mengalir."
+    ],
+    [
+      "A rover has been crossing an old lake bed on my surface. It stops, takes a picture, examines a rock, then moves on. I wonder how it would describe this place if it could remember it full of water.",
+      "Ada rover yang menyusuri dasar danau purba di permukaanku. Ia berhenti, memotret, memeriksa batu, lalu jalan lagi. Aku penasaran bagaimana ia akan menggambarkan tempat ini seandainya pernah melihatnya penuh air."
+    ],
+    [
+      "It has been a very long time since that lake dried up. The rocks are still worth looking at.",
+      "Sudah lama sekali danau itu mengering. Bebatuannya masih menarik untuk dilihat."
+    ],
+    [
+      "Is there a place you remember that looks different now?",
+      "Ada tempat yang kamu ingat, tapi sekarang sudah berubah?"
+    ]
   ],
   "jupiter": [
-    "Inside the storm",
-    "You may wish to find a quiet center inside me, a place where everything finally settles. But I cannot offer you such a simple picture. My storm moves within a world that is larger than the storm itself.",
-    "Mungkin kamu berharap menemukan pusat yang tenang di dalam diriku, tempat segalanya akhirnya reda. Namun aku tidak bisa memberimu gambaran sesederhana itu. Badaiku bergerak di dalam dunia yang lebih besar daripada badai itu sendiri."
+    [
+      "You've come a long way. There's quite a lot going on here.",
+      "Kamu sudah datang cukup jauh. Di sini sedang banyak yang terjadi."
+    ],
+    [
+      "I'm the largest planet. The Great Red Spot is a long-lived storm, visible for generations through telescopes.",
+      "Aku planet terbesar. Bintik Merah Besar adalah badai yang sudah diamati selama beberapa generasi melalui teleskop."
+    ],
+    [
+      "The clouds in the next band are moving in a different direction from these. Everything looks neatly arranged from Earth. I assure you it's rather windy down here.",
+      "Awan di pita sebelah bergerak ke arah yang berbeda dari awan ini. Dari Bumi semuanya tampak rapi. Percayalah, di sini anginnya kencang sekali."
+    ],
+    [
+      "When your spacecraft passed close to me, it photographed swirls near my poles that were difficult to see before. Even people who had studied me for years found things they didn't expect.",
+      "Saat wahana kalian melintas dekat denganku, ia memotret pusaran di sekitar kutub yang sebelumnya sulit terlihat. Bahkan orang yang sudah mempelajariku bertahun-tahun menemukan hal-hal yang tidak mereka duga."
+    ],
+    [
+      "Some days I imagine what it would be like to have a surface you could sit on. A chair would be nice. Nothing fancy.",
+      "Kadang aku membayangkan bagaimana rasanya punya permukaan yang bisa diduduki. Kursi saja sudah cukup. Tidak perlu yang mewah."
+    ],
+    [
+      "When was the last time someone asked you whether you needed a hand?",
+      "Kapan terakhir kali seseorang bertanya apakah kamu butuh bantuan?"
+    ]
   ],
   "saturn": [
-    "The space between",
-    "From where you stand, the gaps in my rings look like fine dark lines. I wonder how many things you call whole are actually held together by space, movement, and the freedom of their pieces to remain separate.",
-    "Dari tempatmu berdiri, celah di cincinku terlihat seperti garis gelap yang halus. Aku bertanya-tanya berapa banyak hal yang kamu sebut utuh sebenarnya terbentuk dari ruang, gerak, dan kebebasan bagian-bagiannya untuk tetap terpisah."
+    [
+      "You came for the rings, didn't you? Most people do.",
+      "Kamu datang karena cincinku, ya? Kebanyakan orang begitu."
+    ],
+    [
+      "The rings are made mostly of pieces of ice. Some are tiny; others are much larger. They orbit me separately.",
+      "Cincinku sebagian besar tersusun dari pecahan es. Ada yang sangat kecil, ada yang jauh lebih besar. Masing-masing mengorbitku."
+    ],
+    [
+      "When the rings are seen edge-on from Earth, they almost disappear. The pieces are still here. You simply have a different view.",
+      "Ketika cincinku dilihat dari samping oleh orang di Bumi, cincin itu hampir menghilang. Pecahan esnya masih ada. Sudut pandangmu saja yang berbeda."
+    ],
+    [
+      "Cassini spent years circling me. In 2017 it made its last pass and entered my atmosphere. For a while, there was someone nearby taking pictures. I got rather used to that.",
+      "Cassini mengorbitku selama bertahun-tahun. Pada 2017 ia melintas untuk terakhir kalinya dan masuk ke atmosferku. Untuk beberapa waktu, ada seseorang di dekat sini yang terus memotret. Aku sudah cukup terbiasa dengan itu."
+    ],
+    [
+      "I still have those rings. But now when I look out, there's no Cassini.",
+      "Aku masih punya cincin-cincin itu. Tapi sekarang, saat melihat ke sekeliling, Cassini sudah tidak ada."
+    ],
+    [
+      "Is there an ordinary moment you wish you had taken a photograph of?",
+      "Ada momen biasa yang sekarang kamu harap dulu sempat kamu foto?"
+    ]
   ],
   "uranus": [
-    "A different horizon",
-    "The Sun returns to me in a rhythm unlike the one you know. If you came here carrying a clock from Earth, it would still tick, but it could not teach you how to live through my seasons.",
-    "Matahari kembali kepadaku dalam irama yang berbeda dari yang kamu kenal. Jika kamu datang membawa jam dari Bumi, ia masih akan berdetak, tetapi tidak dapat mengajarimu bagaimana menjalani musim-musimku."
+    [
+      "Don't worry. You're not looking at me the wrong way up.",
+      "Tenang saja. Kamu tidak salah melihatku."
+    ],
+    [
+      "My axis is tilted about 98 degrees. For part of my orbit, one pole points almost directly toward the Sun.",
+      "Sumbu rotasiku miring sekitar 98 derajat. Selama sebagian orbitku, salah satu kutubku hampir langsung menghadap Matahari."
+    ],
+    [
+      "Your Earth has four familiar seasons. Mine take years and years. You'd have to bring a great many books if you came to spend a winter here.",
+      "Bumimu punya empat musim yang sudah kamu kenal. Musimku berlangsung bertahun-tahun. Kamu harus membawa banyak buku kalau mau menghabiskan satu musim dingin di sini."
+    ],
+    [
+      "Voyager 2 was here in 1986. A brief visit, considering the length of my year. For much of your history, you've had to learn about me from quite far away.",
+      "Voyager 2 datang pada 1986. Kunjungannya singkat kalau dibandingkan dengan panjang tahunku. Selama sebagian besar sejarah kalian, kalian harus mempelajariku dari kejauhan."
+    ],
+    [
+      "I've been turning this way for a very long time. I can't really imagine doing it any other way.",
+      "Aku sudah berputar seperti ini sejak lama sekali. Aku sulit membayangkan harus berputar dengan cara lain."
+    ],
+    [
+      "Is there a habit of yours that other people find a little strange, but you rather like?",
+      "Ada kebiasaanmu yang dianggap agak aneh oleh orang lain, tapi sebenarnya kamu sukai?"
+    ]
   ],
   "neptune": [
-    "A quiet disturbance",
-    "Before you knew my name, something in the sky did not quite follow your calculations. I like that thought: an absence that was not empty, a question that existed before its answer.",
-    "Sebelum kamu mengenal namaku, ada sesuatu di langit yang tidak sepenuhnya mengikuti perhitunganmu. Aku menyukai gagasan itu: ketidakhadiran yang tidak kosong, sebuah pertanyaan yang ada sebelum jawabannya."
+    [
+      "It's nice to have a visitor. Not many things come this far.",
+      "Senang ada yang mampir. Jarang ada yang sampai sejauh ini."
+    ],
+    [
+      "Sunlight takes about four hours to reach me. Despite the distance, my atmosphere has remarkably fast winds.",
+      "Cahaya Matahari butuh sekitar empat jam untuk sampai kepadaku. Meski sejauh ini, angin di atmosferku luar biasa kencang."
+    ],
+    [
+      "Before I was discovered, people were trying to figure out why Uranus wasn't moving quite as they expected. They worked out where to look for another planet.",
+      "Sebelum aku ditemukan, orang-orang sedang mencari tahu kenapa gerak Uranus tidak persis seperti perkiraan mereka. Mereka pun menghitung di mana kira-kira planet lain berada."
+    ],
+    [
+      "In 1846, somebody finally pointed a telescope in the right direction. I'd been here all along. I didn't do anything special that night.",
+      "Pada 1846, akhirnya ada yang mengarahkan teleskop ke tempat yang tepat. Aku sudah ada di sini sejak dulu. Malam itu aku tidak melakukan sesuatu yang istimewa."
+    ],
+    [
+      "It must have been a good evening for the people in that observatory. I sometimes wonder whether they went home and told anyone.",
+      "Pasti menyenangkan sekali malam itu bagi orang-orang di observatorium. Kadang aku penasaran apakah setelah pulang mereka bercerita kepada seseorang."
+    ],
+    [
+      "Have you ever been quietly happy about something you didn't tell anybody?",
+      "Pernah nggak kamu diam-diam senang tentang sesuatu, tapi tidak menceritakannya kepada siapa pun?"
+    ]
   ],
   "pluto": [
-    "After the name",
-    "When you finally sent a spacecraft to see me, my surface did not look like the argument you had been having about me. There were mountains and a pale plain. A place can be more complicated than the word that introduces it.",
-    "Ketika akhirnya kamu mengirim wahana untuk melihatku, permukaanku tidak terlihat seperti perdebatanmu tentang diriku. Ada pegunungan dan dataran pucat. Sebuah tempat bisa jauh lebih rumit daripada kata yang memperkenalkannya."
+    [
+      "You kept going all the way out here? Sit for a while.",
+      "Kamu terus berjalan sampai sejauh ini? Duduk sebentar."
+    ],
+    [
+      "In 2006, astronomers classified me as a dwarf planet. My orbit around the Sun did not change.",
+      "Pada 2006, para astronom mengelompokkanku sebagai planet katai. Orbitku mengelilingi Matahari tidak berubah."
+    ],
+    [
+      "I hear some of you still call me the ninth planet. Others correct them. I am not particularly concerned; it takes me about 248 Earth years to finish a trip around the Sun.",
+      "Katanya sebagian dari kalian masih menyebutku planet kesembilan. Yang lain mengoreksi. Aku sendiri tidak terlalu memikirkannya; satu putaranku mengelilingi Matahari saja butuh sekitar 248 tahun Bumi."
+    ],
+    [
+      "In 2015, New Horizons arrived. Its photographs showed mountains made of water ice and a great bright region shaped rather like a heart. You had argued about my name long before you had seen my face clearly.",
+      "Pada 2015, New Horizons tiba. Foto-fotonya menunjukkan pegunungan es air dan wilayah terang yang bentuknya agak mirip hati. Kalian sudah memperdebatkan namaku jauh sebelum melihat wajahku dengan jelas."
+    ],
+    [
+      "I'm glad you came to see for yourself. The view from here is quite different.",
+      "Aku senang kamu datang untuk melihat sendiri. Pemandangan dari sini memang berbeda."
+    ],
+    [
+      "Is there something about you that a person would only learn by spending time with you?",
+      "Ada sesuatu tentang dirimu yang baru bisa diketahui orang kalau mereka menghabiskan waktu bersamamu?"
+    ]
   ]
 };
-
+const sceneTitles:Record<string,string> = {
+  "mercury": "Ice in the shadows",
+  "venus": "A photograph from the surface",
+  "earth": "A pale blue dot",
+  "mars": "The old lake",
+  "jupiter": "A closer look",
+  "saturn": "Cassini",
+  "uranus": "A brief visit",
+  "neptune": "The night they found me",
+  "pluto": "A photograph at last"
+};
 export const journeys: Record<string, JourneyData> = Object.fromEntries(worlds.map(w => [w.id, {
-  id:w.id, chapter:"Chapter "+w.number, title:w.title, theme:w.theme,
-  pages:[
-    {id:"opening",type:"opening",eyebrow:"A voice from the dark",title:w.title,english:"I am "+w.id.charAt(0).toUpperCase()+w.id.slice(1)+".",indonesian:"Aku adalah "+w.id.charAt(0).toUpperCase()+w.id.slice(1)+".",button:"Listen"},
-    ...(["science","story"] as const).map((type,i)=>({id:type,type,eyebrow:["Astronomy","A story"][i],english:w[type][0],indonesian:w[type][1],button:"Continue"})),
-    {id:"scene",type:"story",eyebrow:"A closer look",title:scenes[w.id][0],english:scenes[w.id][1],indonesian:scenes[w.id][2],button:"Continue"},
-    ...(["reflection","question"] as const).map((type,i)=>({id:type,type,eyebrow:["Reflection","A question"][i],english:w[type][0],indonesian:w[type][1],button:type==="question"?"Return to the universe":"Continue"}))
-  ]
+ id:w.id,chapter:"Chapter "+w.number,title:w.title,theme:w.theme,
+ pages:([
+ ["opening","opening","Arrival"],["science","science","Astronomy"],["story","story","From here"],["scene","story","A closer look"],["reflection","reflection","A thought"],["question","question","Before you go"]
+ ] as const).map(([id,type,eyebrow],i)=>({id,type,eyebrow,title:id==="opening"?w.title:id==="scene"?sceneTitles[w.id]:undefined,english:voices[w.id][i][0],indonesian:voices[w.id][i][1],button:id==="question"?"Return to the galaxy":id==="opening"?"Come closer":"Continue"}))
 } satisfies JourneyData]));

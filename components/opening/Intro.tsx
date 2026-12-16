@@ -53,7 +53,7 @@ export default function Intro() {
         }}
         className="mt-8 text-lg italic text-white/70"
       >
-        The Universe Has Always Been Telling Stories.
+        Nine worlds. A little time to look closer.
       </motion.p>
 
       {/* Indonesian */}
@@ -70,9 +70,7 @@ export default function Intro() {
         }}
         className="mt-2 text-sm text-white/40"
       >
-        Semesta selalu bercerita.
-        <br />
-        Hanya saja, kita yang perlahan lupa cara mendengarkannya.
+        Sembilan dunia. Mari mengenalnya sedikit lebih dekat.
       </motion.p>
 
       {/* Signature */}
