@@ -1,43 +1,55 @@
 @import "tailwindcss";
-
-:root {
-  --background: #f8f5ef;
-  --foreground: #2b2b2b;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-
-  --font-heading: var(--font-heading);
-  --font-body: var(--font-body);
-}
-
-html,
-body {
-  margin: 0;
-  padding: 0;
-  width: 100%;
-  height: 100%;
-
-  background: var(--background);
-  color: var(--foreground);
-
-  overflow: hidden;
-}
-
-body {
-  font-family: var(--font-body);
-}
-
-.heading {
-  font-family: var(--font-heading);
-}
-
-* {
-  box-sizing: border-box;
-}
-
-button {
-  cursor: pointer;
-}
+:root{--background:#070b16;--foreground:#ece9e3}
+@theme inline{--color-background:var(--background);--color-foreground:var(--foreground)}
+html,body{margin:0;padding:0;width:100%;min-height:100%;background:var(--background);color:var(--foreground)}
+body{font-family:var(--font-body),Arial,sans-serif}
+.heading{font-family:var(--font-heading),Georgia,serif}
+*{box-sizing:border-box}
+button{cursor:pointer}
+button:focus-visible{outline:2px solid #e3d5b7;outline-offset:4px}
+button:disabled{cursor:default;opacity:.35}
+.av-galaxy,.av-reader{position:relative;isolation:isolate;min-height:100svh;overflow:hidden;background:radial-gradient(ellipse at 35% 40%,#18223b 0%,#0b1020 38%,#070a12 78%);color:#f1eee8}
+.av-galaxy{padding:clamp(20px,4vw,64px);display:flex;flex-direction:column;gap:24px}
+.av-stars{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.45;background-image:radial-gradient(1px 1px at 23px 37px,#dbe8ff 98%,transparent),radial-gradient(1px 1px at 91px 83px,#fff 95%,transparent),radial-gradient(1.5px 1.5px at 160px 18px,#afbad8 95%,transparent);background-size:173px 137px,211px 193px,283px 227px}
+.av-top{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+.av-top h1,.av-panel h2,.av-reading h1{font-family:var(--font-heading),Georgia,serif;font-weight:400;line-height:1.05}
+.av-top h1{font-size:clamp(38px,5vw,70px);margin:8px 0 12px}
+.av-kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#b7bdd0}
+.av-muted{color:#b8c1d2;font-size:14px;line-height:1.8}
+.av-explore{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,320px);align-items:center;gap:clamp(16px,4vw,56px);flex:1;max-width:1200px;width:100%;margin:auto}
+.av-map{position:relative;aspect-ratio:1;width:100%;max-width:min(600px,66vh);margin:auto}
+.av-orbits{position:absolute;inset:0;width:100%;height:100%}
+.av-sun{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:7%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff9df,#f9c86c 70%,#b86239);box-shadow:0 0 32px #f5c57980,0 0 65px #f9c86c30}
+.av-orb{position:absolute;transform:translate(-50%,-50%);width:44px;height:44px;display:grid;place-items:center;border:0;background:none;padding:0}
+.av-sphere{display:block;border-radius:50%;border:1px solid #ffffff28;transition:box-shadow .3s}
+.av-orb-label{position:absolute;top:100%;font-size:11px;text-transform:capitalize;color:#fff;white-space:nowrap}
+.av-map-caption{position:absolute;bottom:0;left:0;width:100%;text-align:center;font-size:10px;color:#9ba8bd;letter-spacing:.06em}
+.av-panel{border:1px solid #ffffff1e;background:#101827b8;border-radius:20px;padding:28px;box-shadow:0 20px 80px #0003}
+.av-symbol{display:block;font:400 58px/1.2 Georgia,serif;margin:18px 0;color:var(--av-accent,#e2cc9d)}
+.av-name{text-transform:capitalize;color:#b9c0d1;font-size:13px;letter-spacing:.14em}
+.av-panel h2{font-size:38px;margin:6px 0 16px}
+.av-enter{display:flex;justify-content:space-between;align-items:center;border:1px solid #d4bc92;width:100%;padding:13px 17px;border-radius:8px;margin-top:24px;background:#fff1;color:#fff;font-size:14px}
+.av-enter:hover{background:#fff2}
+.av-worlds{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.av-worlds button{display:flex;align-items:center;gap:6px;border:1px solid #ffffff20;border-radius:20px;background:#ffffff08;padding:9px 12px;text-transform:capitalize;font-size:12px;color:#e5e7ef}
+.av-worlds button[aria-pressed=true]{background:#ffffff15}
+.av-reader{display:flex;flex-direction:column;background:radial-gradient(ellipse at 50% 10%,color-mix(in srgb,var(--av-accent,#c3ad91) 16%,#0a1020),#080b13 68%)}
+.av-reader-header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:20px clamp(16px,4vw,52px);border-bottom:1px solid #ffffff14;font-size:12px;text-transform:capitalize;color:#c2c7d3}
+.av-reader-header button,.av-reader-nav button{background:none;border:0;color:inherit;padding:8px 4px;font-size:13px}
+.av-langs{display:flex;gap:8px}
+.av-langs button[aria-pressed=true]{color:var(--av-accent);border-bottom:1px solid var(--av-accent)}
+.av-reading{width:min(100%,800px);margin:auto;padding:clamp(24px,5vw,64px);text-align:center}
+.av-reading article{min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.av-reading .av-symbol{margin:0 0 20px}
+.av-reading .av-kicker{color:var(--av-accent)}
+.av-reading h1{font-size:clamp(36px,6vw,64px);margin:18px 0}
+.av-prose{font-family:var(--font-heading),Georgia,serif;font-size:clamp(28px,4vw,48px);line-height:1.25;margin:24px 0;max-width:650px;overflow-wrap:anywhere}
+.av-translation{font-size:clamp(15px,2vw,19px);line-height:1.85;color:#b9bfce;max-width:600px}
+.av-divider{color:var(--av-accent);font-size:20px;margin:28px 0}
+.av-reader-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #ffffff20;padding-top:15px;color:#d9dbe3;font-size:12px;text-align:center}
+.av-reader-nav button:last-child{color:var(--av-accent)}
+.av-progress{display:flex;justify-content:center;gap:7px;margin-top:22px}
+.av-progress span{height:3px;width:25px;background:#ffffff25;border-radius:4px}
+.av-progress span.active{background:var(--av-accent)}
+@media(max-width:700px){.av-explore{grid-template-columns:1fr;gap:16px}.av-map{max-width:min(100%,420px)}.av-top{display:block}.av-top>span{display:block;margin-top:12px}.av-panel{padding:20px}.av-panel .av-symbol{font-size:40px;margin:8px 0}.av-panel h2{font-size:32px}.av-galaxy{gap:18px}.av-reader-header{justify-content:space-between}.av-reading article{min-height:260px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

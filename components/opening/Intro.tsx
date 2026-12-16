@@ -17,7 +17,7 @@ export default function Intro() {
         duration: 2,
         ease: "easeOut",
       }}
-      className="text-center"
+      className="text-center px-5"
     >
       {/* Title */}
       <motion.h1
@@ -32,7 +32,7 @@ export default function Intro() {
         transition={{
           duration: 2.5,
         }}
-        className="text-7xl font-light text-white"
+        className="heading text-4xl sm:text-6xl lg:text-7xl font-light text-white"
       >
         ANVERS
       </motion.h1>

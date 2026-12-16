@@ -13,8 +13,8 @@ const body = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Anvers",
-  description: "A world of curiosity and imagination",
+  title: "Anvers — The Universe Within",
+  description: "Nine worlds, nine stories. A bilingual journey through astronomy and the human experience.",
 };
 
 export default function RootLayout({

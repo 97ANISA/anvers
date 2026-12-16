@@ -14,7 +14,7 @@ export default function Stars() {
   const [stars, setStars] = useState<Star[]>([]);
 
   useEffect(() => {
-    const generatedStars = Array.from({ length: 220 }, () => ({
+    const generatedStars = Array.from({ length: 70 }, () => ({
       size: Math.random() * 3 + 1,
       left: `${Math.random() * 100}%`,
       top: `${Math.random() * 100}%`,
